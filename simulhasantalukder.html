@@ -1,1 +1,297 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Simul Hasan Talukder — Academic Portfolio</title>
+  <style>
+    :root {
+      --bg: #f6f3ee;
+      --paper: #fcfbf9;
+      --ink: #222222;
+      --muted: #555555;
+      --crimson: #a81c2c;
+      --crimson-dark: #861421;
+      --link: #1c5d99;
+      --border: #d9cfc6;
+      --news-bg: #eef4f5;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+    }
+
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 28px 20px 60px;
+    }
+
+    /* Header */
+    .profile-header {
+      display: flex;
+      gap: 28px;
+      align-items: flex-start;
+      margin-bottom: 22px;
+    }
+
+    .profile-photo {
+      width: 170px;
+      height: 195px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      background: #e5dfd7;
+      flex-shrink: 0;
+    }
+
+    .profile-meta h1 {
+      margin: 0 0 6px;
+      font-size: 2.2rem;
+      font-weight: 500;
+      color: var(--crimson);
+      letter-spacing: 0.2px;
+    }
+
+    .profile-meta .role {
+      margin: 0;
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+
+    .profile-meta .affil {
+      margin: 2px 0 12px;
+      font-size: 1.02rem;
+      color: var(--muted);
+    }
+
+    .quick-links {
+      font-size: 0.98rem;
+      color: var(--muted);
+    }
+
+    /* Navigation */
+    nav {
+      background: var(--crimson);
+      margin-bottom: 30px;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    nav a {
+      display: inline-block;
+      color: #fff;
+      padding: 11px 14px;
+      font-size: 0.98rem;
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background: var(--crimson-dark);
+      text-decoration: none;
+    }
+
+    /* Main Layout */
+    .layout {
+      display: grid;
+      grid-template-columns: 1fr 290px;
+      gap: 36px;
+      align-items: start;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    h2.section-title {
+      margin: 0 0 14px;
+      padding-bottom: 6px;
+      font-size: 1.45rem;
+      font-weight: 500;
+      color: var(--crimson);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .item {
+      margin-bottom: 14px;
+    }
+
+    .pub-list {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    .pub-list li {
+      margin-bottom: 10px;
+    }
+
+    /* News Sidebar */
+    .news-box {
+      background: var(--news-bg);
+      border-top: 3px solid var(--crimson);
+      padding: 16px 18px;
+    }
+
+    .news-box h2 {
+      margin: 0 0 12px;
+      font-size: 1.35rem;
+      font-weight: 500;
+      color: var(--crimson);
+    }
+
+    .news-entry {
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #d2e0e3;
+      font-size: 0.94rem;
+    }
+
+    .news-entry:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .news-date {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 3px;
+    }
+
+    @media (max-width: 820px) {
+      .layout { grid-template-columns: 1fr; }
+      .profile-header { flex-direction: column; align-items: center; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="profile-header">
+      <img src="profile.jpg" alt="Md. Simul Hasan Talukder" class="profile-photo" />
+      <div class="profile-meta">
+        <h1>Md. Simul Hasan Talukder</h1>
+        <p class="role">Assistant Professor, Department of Electrical and Electronic Engineering (EEE)</p>
+        <p class="affil">Dhaka University of Engineering &amp; Technology (DUET), Gazipur</p>
+        <div class="quick-links">
+          <a href="mailto:your-email@duet.ac.bd">Email</a> /
+          <a href="#background">CV</a> /
+          <a href="https://scholar.google.com" target="_blank" rel="noopener">Google Scholar</a> /
+          <a href="https://www.researchgate.net" target="_blank" rel="noopener">ResearchGate</a> /
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </header>
+
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#about" class="active">Home</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#beyond">Beyond Research</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="layout">
+      <main>
+        <section id="about">
+          <h2 class="section-title">About me</h2>
+          <p>
+            I am an Assistant Professor in the Department of Electrical and Electronic Engineering (EEE)
+            at DUET, Gazipur. My research focuses on machine learning, deep learning, computer vision,
+            multimodal foundation models, and medical imaging.
+          </p>
+          <p>
+            I am preparing for doctoral research in multimodal neuroimaging and longitudinal modeling
+            of glioma progression using perfusion MRI and fMRI.
+          </p>
+        </section>
+
+        <section id="research">
+          <h2 class="section-title">Research</h2>
+          <div class="item">
+            <strong>Explainable Medical Imaging &amp; Diagnostics.</strong>
+            Developing interpretable pipelines for brain tumor classification, microscopic blood cancer
+            analysis, ECG arrhythmia detection, and ERG-based screening.
+          </div>
+          <div class="item">
+            <strong>Multimodal &amp; State-Space Foundation Models.</strong>
+            Investigating longitudinal representation learning to distinguish therapy resistance and
+            pseudoprogression in neuro-oncology.
+          </div>
+        </section>
+
+        <section id="publications">
+          <h2 class="section-title">Selected Publications</h2>
+          <ol class="pub-list">
+            <li>
+              Brain tumor classification utilizing pixel distribution and spatial dependencies
+              higher-order statistical measurements through explainable ML models. <em>Scientific Reports</em>.
+            </li>
+            <li>
+              Explainable machine learning and statistical feature pipelines for clinical tabular
+              and imaging datasets. <em>Journal of Big Data</em> (2025).
+            </li>
+          </ol>
+        </section>
+
+        <section id="background">
+          <h2 class="section-title">Background</h2>
+          <div class="item">
+            <strong>M.Sc. in EEE</strong> — Rajshahi University of Engineering &amp; Technology (RUET), 2023.
+          </div>
+          <div class="item">
+            <strong>B.Sc. in EEE</strong> — Khulna University of Engineering &amp; Technology (KUET), 2019.
+          </div>
+        </section>
+
+        <section id="beyond">
+          <h2 class="section-title">Beyond Research</h2>
+          <p>
+            Teaching undergraduate and postgraduate courses (Applied Machine Learning, DSP, DIP,
+            Solid-State Devices), supervising theses, and supporting CRTS consultancy and testing.
+          </p>
+        </section>
+
+        <section id="contact">
+          <h2 class="section-title">Contact</h2>
+          <p>
+            Department of EEE, Dhaka University of Engineering &amp; Technology (DUET), Gazipur-1707, Bangladesh.<br />
+            Email: <a href="mailto:your-email@duet.ac.bd">your-email@duet.ac.bd</a>
+          </p>
+        </section>
+      </main>
+
+      <aside class="news-box" aria-label="News">
+        <h2>News</h2>
+        <div class="news-entry">
+          <div class="news-date">2026</div>
+          Awarded the Murdoch International Postgraduate Scholarship for doctoral studies.
+        </div>
+        <div class="news-entry">
+          <div class="news-date">Sep 2025</div>
+          Journal article published in <em>Journal of Big Data</em>.
+        </div>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>
